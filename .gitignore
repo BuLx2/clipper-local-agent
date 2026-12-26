@@ -1,0 +1,44 @@
+# Secrets & OAuth credentials (CRITICAL - never commit!)
+.env
+.env.*
+start_clipper.local.bat
+*.local.bat
+backend/publishing/client_secret*.json
+backend/publishing/token*.json
+*secret*.json
+*token*.json
+
+# Virtual environments & dependencies
+venv/
+.venv/
+backend/venv/
+node_modules/
+frontend/node_modules/
+
+# Runtime databases, logs & media artifacts
+*.db
+*.db-journal
+*.sqlite*
+*.log
+*.err
+*.mp4
+*.mkv
+*.webm
+*.wav
+*.mp3
+*.vtt
+*.srt
+*.ass
+data/
+analysis/
+cta-video/
+backend/music/
+backend/sfx/
+backend/voices/
+
+# Python / editor caches
+__pycache__/
+*.pyc
+.pytest_cache/
+.claude/
+frontend/dist/

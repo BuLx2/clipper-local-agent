@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-console-bg text-console-text font-sans;
+}
+
+/* Signature element: a faint scanline texture behind the console panel,
+   evoking a broadcast monitor without tipping into kitsch. Applied via
+   a class rather than globally so it stays confined to the log panel. */
+.scanlines {
+  background-image: repeating-linear-gradient(
+    to bottom,
+    rgba(255, 255, 255, 0.02),
+    rgba(255, 255, 255, 0.02) 1px,
+    transparent 1px,
+    transparent 3px
+  );
+}
+
+/* Pulsing "tally light" dot used next to actively-processing jobs. */
+@keyframes tally-pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.35; }
+}
+.tally-dot {
+  animation: tally-pulse 1.4s ease-in-out infinite;
+}

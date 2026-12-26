@@ -1,0 +1,17 @@
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+websockets==13.1
+pydantic==2.9.2
+yt-dlp>=2025.1.1
+faster-whisper==1.0.3
+ffmpeg-python==0.2.0
+google-api-python-client==2.149.0
+google-auth-httplib2==0.2.0
+google-auth-oauthlib==1.2.1
+feedparser==6.0.11
+pyttsx3==2.98
+opencv-python-headless==4.10.0.84
+Pillow
+requests
+piper-tts
+numpy
